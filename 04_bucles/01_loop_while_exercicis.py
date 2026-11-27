@@ -141,8 +141,3 @@ while num != secret:
 
     secret = int(input("Torna-ho a provar: "))
 print("Ho has encertat!")
-
-
-
-
-

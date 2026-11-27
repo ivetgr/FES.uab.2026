@@ -32,6 +32,13 @@ for numero in numeros:
 
 print(maxim)
 
+# Exercici 4: Filtrar cadenes per longitud
+# Donada la llista de paraules següent:
+# paraules = ["casa", "arbre", "sol", "elefant", "lluna"]
+# Crea una llista nova que contingui només les paraules amb més de 5 lletres
+# fent servir un bucle for i list comprehension.
+
+paraules = ["casa", "arbre", "sol", "elefants", "lluna"]
 
 
 
